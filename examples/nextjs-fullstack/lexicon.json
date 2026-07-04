@@ -1,0 +1,12 @@
+{
+  "client": "hub",
+  "project": "hub",
+  "environment": "local",
+  "languages": ["fr", "en"],
+  "areas": ["catalog"],
+  "output": {
+    "format": "nested_json",
+    "base_path": "public/locales",
+    "pattern": "{locale}/{area}.json"
+  }
+}
